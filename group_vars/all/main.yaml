@@ -2,21 +2,28 @@
 # ansible_password: DevOps321
 # ansible_user: "{{ vault_ansible_user }}"
 # ansible_password: "{{ vault_ansible_password }}"
-# mysql_root_password: "{{ vault_mysql_root_password }}"
-# mysql_root_password: "{{ lookup('amazon.aws.aws_secret', 'roboshop/dev/ansible', region='us-east-1') | from_json | json_query('mysql_root_password')  }}"
-# rabbitmq_user: "{{ vault_rabbitmq_user }}"
-# rabbitmq_password: "{{ vault_rabbitmq_password }}"
-# shipping_db_user: "{{ vault_shipping_db_user }}"
-# shipping_db_password: "{{ vault_shipping_db_password }}"
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
 
+domain: ksrdaws92s.store
 mongodb_host: mongodb-{{ env }}.ksrdaws92s.store
 redis_host: redis-{{ env }}.ksrdaws92s.store
 mysql_host: mysql-{{ env }}.ksrdaws92s.store
 rabbitmq_host: rabbitmq-{{ env }}.ksrdaws92s.store
-catalogue_host: catalogue-{{ env }}.ksrdaws92s.store
-user_host: user-{{ env }}.ksrdaws92s.store
-cart_host: cart-{{ env }}.ksrdaws92s.store
-shipping_host: shipping-{{ env }}.ksrdaws92s.store
-payment_host: payment-{{ env }}.ksrdaws92s.store
+catalogue_host: catalogue.backend-alb-{{ env }}.ksrdaws92s.store
+user_host: user.backend-alb-{{ env }}.ksrdaws92s.store
+cart_host: cart.backend-alb-{{ env }}.ksrdaws92s.store
+shipping_host: shipping.backend-alb-{{ env }}.ksrdaws92s.store
+payment_host: payment.backend-alb-{{ env }}.ksrdaws92s.store
+
+# catalogue_host: catalogue-{{ env }}.ksrdaws92s.store
+# user_host: user-{{ env }}.ksrdaws92s.store
+# cart_host: cart-{{ env }}.ksrdaws92s.store
+# shipping_host: shipping-{{ env }}.ksrdaws92s.store
+# payment_host: payment-{{ env }}.ksrdaws92s.store
+
 
 
